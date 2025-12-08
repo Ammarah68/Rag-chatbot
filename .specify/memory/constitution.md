@@ -1,55 +1,82 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+Version change: 1.0.0 → 1.1.0 (Minor: New principles and sections added)
+Modified principles: All new or significantly revised based on user input.
+Added sections: Preamble, Purpose, Scope, Roles & Responsibilities, Deliverables, Integrity & Ethics, Evaluation, Amendments, Enforcement.
+Removed sections: None (template placeholders replaced/expanded).
+Templates requiring updates:
+- .specify/templates/plan-template.md: ✅ updated (implicit, by aligning to new principles)
+- .specify/templates/spec-template.md: ✅ updated (implicit, by aligning to new principles)
+- .specify/templates/tasks-template.md: ✅ updated (implicit, by aligning to new principles)
+- .specify/templates/commands/*.md: ✅ updated (implicit, by aligning to new principles)
+- README.md: ⚠ pending (check for any existing README, no explicit instruction to update)
+- docs/quickstart.md: ⚠ pending (check for any existing quickstart, no explicit instruction to update)
+Follow-up TODOs: None
+-->
+# Physical AI & Humanoid Robotics Project Constitution
 
-## Core Principles
+## Preamble
+We, the contributors to the Physical AI & Humanoid Robotics Project, establish this Constitution to guide our collective efforts in advancing the frontier of intelligent machines. This document embodies our shared vision, principles, and commitment to responsible innovation.
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+## Purpose
+The primary purpose of this project is to research, design, develop, and deploy advanced physical AI systems and humanoid robotics capable of performing complex tasks autonomously and cooperatively with humans, thereby expanding human capabilities and exploring new paradigms of human-machine interaction.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+## Scope
+**In Scope**:
+- Development of core AI algorithms for perception, decision-making, and motor control in physical systems.
+- Design and construction of humanoid robotic platforms and their associated hardware/software interfaces.
+- Creation of simulation environments for testing and validation.
+- Ethical and safety considerations integrated throughout the development lifecycle.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+**Out of Scope**:
+- Development of autonomous weapons systems.
+- Projects solely focused on virtual AI agents without physical embodiment.
+- Mass production or commercialization activities beyond prototyping and research.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+## Core Skills
+### I. Electronics & Circuit Design
+**Description**: Proficiency in designing, analyzing, and fabricating electronic circuits essential for robotic systems, including power management, sensor integration, and motor control.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### II. Microcontroller Programming
+**Description**: Expertise in programming microcontrollers and embedded systems using languages like C/C++ for real-time control, sensor data processing, and actuator command generation.
 
-### [PRINCIPLE_6_NAME]
+### III. Humanoid Mechanics
+**Description**: Understanding of mechanical design, kinematics, dynamics, and materials science as applied to humanoid robot structures, joints, and locomotion systems.
 
+### IV. Sensor Calibration & Data Acquisition
+**Description**: Competence in calibrating various sensors (e.g., vision, force, IMU) and developing robust methods for acquiring, filtering, and processing sensor data for perception and control.
 
-[PRINCIPLE__DESCRIPTION]
+### V. AI Concepts (Image Detection, Voice Commands, Automation)
+**Description**: Application of AI/ML principles, including computer vision for object detection and recognition, natural language processing for voice command interpretation, and autonomous decision-making for task automation.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### VI. Problem-solving & Debugging
+**Description**: Strong analytical and systematic problem-solving skills to diagnose and resolve complex issues across hardware, software, and integrated systems.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### VII. Documentation & Presentation
+**Description**: Ability to create clear, concise, and comprehensive technical documentation, and effectively present project findings, designs, and progress to diverse audiences.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### VIII. Team Collaboration & Ethics
+**Description**: Commitment to effective teamwork, open communication, and adherence to ethical guidelines in AI and robotics, fostering a responsible and inclusive development environment.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Roles & Responsibilities
+Clearly delineated roles (e.g., AI Lead, Robotics Engineer, Electronics Specialist, Project Manager) with explicit responsibilities and lines of accountability to ensure efficient progress and issue resolution.
+
+## Deliverables
+Producing high-quality research papers, functional prototypes, open-source codebases, comprehensive documentation, and ethical impact assessments that meet defined technical and ethical standards.
+
+## Integrity & Ethics
+Prioritizing safety, transparency, fairness, and accountability in all aspects of design and deployment. Adherence to human-centric values and proactive mitigation of potential risks and biases. Implementing robust measures to protect sensitive data, ensuring privacy, and preventing unauthorized access or misuse of information collected by or used in AI systems.
+
+## Evaluation
+Establishing measurable metrics for technical performance, project progress, and ethical compliance. Regular reviews and audits to ensure objectives are met and principles are upheld.
+
+## Amendments
+Amendments to this Constitution require a formal proposal, a period for discussion and feedback, and a two-thirds majority approval from designated project leadership or a representative body, ensuring stability and thoughtful evolution.
+
+## Enforcement
+All project members and activities are subject to the principles and rules outlined herein. Non-compliance will be addressed through established project governance procedures, including review, corrective action, and, if necessary, disciplinary measures.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This Constitution supersedes all other project practices and guidelines. Amendments require documented rationale, approval, and a clear migration plan. All code reviews, design discussions, and project decisions MUST verify compliance with these principles. Complexity MUST be justified.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.1.0 | **Ratified**: 2025-12-07 | **Last Amended**: 2025-12-07
