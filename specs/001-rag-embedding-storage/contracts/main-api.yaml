@@ -1,0 +1,203 @@
+# API Contract for RAG Embedding and Vector Storage
+
+# Note: This is a conceptual contract since the implementation is primarily a script
+# with functions rather than a traditional API service
+
+openapi: 3.0.0
+info:
+  title: RAG Embedding and Vector Storage Functions
+  version: 1.0.0
+  description: Functions for the RAG pipeline implementation
+
+paths:
+  /functions/initialize_backend:
+    post:
+      summary: Initialize backend folder and bootstrap project
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                project_name:
+                  type: string
+                  description: Name of the project to initialize
+                  example: "rag-embedding-storage"
+      responses:
+        '200':
+          description: Backend project initialized successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  status:
+                    type: string
+                  message:
+                    type: string
+                  directory:
+                    type: string
+
+  /functions/verify_content_access:
+    post:
+      summary: Verify public content access from Docusaurus site
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                base_url:
+                  type: string
+                  description: Base URL of the Docusaurus site
+                  example: "https://example-docusaurus-site.com"
+      responses:
+        '200':
+          description: Content accessibility verified
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  accessible:
+                    type: boolean
+                  modules_found:
+                    type: array
+                    items:
+                      type: string
+
+  /functions/extract_and_chunk:
+    post:
+      summary: Extract and chunk module-wise text with metadata
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                module_urls:
+                  type: array
+                  items:
+                    type: string
+                  description: Array of URLs for each module to process
+                overlap_percent:
+                  type: number
+                  description: Percentage of overlap between chunks
+                  default: 0.2
+      responses:
+        '200':
+          description: Text extracted and chunked successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  chunks:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        id:
+                          type: string
+                        content:
+                          type: string
+                        metadata:
+                          type: object
+                          properties:
+                            module_id:
+                              type: string
+                            section:
+                              type: string
+                            source_url:
+                              type: string
+                        chunk_index:
+                          type: integer
+                        overlap_with_next:
+                          type: string
+
+  /functions/generate_embeddings:
+    post:
+      summary: Generate embeddings using Cohere models
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                text_chunks:
+                  type: array
+                  items:
+                    type: string
+                  description: Array of text chunks to embed
+                model:
+                  type: string
+                  description: Cohere model to use for embeddings
+                  default: "embed-multilingual-v2.0"
+      responses:
+        '200':
+          description: Embeddings generated successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  embeddings:
+                    type: array
+                    items:
+                      type: array
+                      items:
+                        type: number
+                      description: Array of float values representing the embedding vector
+                  model_used:
+                    type: string
+
+  /functions/store_vectors:
+    post:
+      summary: Store and validate vectors in Qdrant collection
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                embeddings:
+                  type: array
+                  items:
+                    type: object
+                    properties:
+                      vector:
+                        type: array
+                        items:
+                          type: number
+                      metadata:
+                        type: object
+                        properties:
+                          module_id:
+                            type: string
+                          section:
+                            type: string
+                          source_url:
+                            type: string
+                collection_name:
+                  type: string
+                  description: Name of the Qdrant collection
+                  default: "rag_embeddings"
+      responses:
+        '200':
+          description: Vectors stored and validated successfully
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  stored_count:
+                    type: integer
+                  collection_name:
+                    type: string
+                  validation_result:
+                    type: string

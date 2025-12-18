@@ -1,0 +1,1 @@
+Create a concise, Docsurus-ready Development Plan for 'Physical AI & Humanoid Robotics'. Include Objective, Phases, Tasks, Timeline (Weeks 1-13), Resources & Hardware, Team Roles, Deliverables, Risk & Mitigation. Output Markdown with headings (#, ##, ###), bullets (-), and frontmatter (title, description, order) ready for /docs/modules/development-plan.md.

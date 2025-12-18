@@ -1,0 +1,12 @@
+/sp.specify "Create a concise, structured Development Plan for the 'Physical AI & Humanoid Robotics' textbook project. Include:
+
+- **Objective**: Define project goals, scope, and expected outcomes.  
+- **Phases**: Planning, Module Development, Simulation & Testing, Capstone Project, Documentation, Review.  
+- **Tasks per Phase**: Key activities for students and instructors, including ROS 2 setup, Gazebo/Unity simulation, NVIDIA Isaac integration, VLA implementation, and lab setup.  
+- **Timeline**: Weekly schedule (Weeks 1-13) with milestones for modules, assessments, and capstone.  
+- **Resources & Hardware**: Workstations, Jetson Edge AI kits, sensors, optional robots, cloud resources.  
+- **Team Roles**: Responsibilities of students, instructors, and teams.  
+- **Deliverables**: Module content, simulations, prototypes, documentation, final report, and capstone demo.  
+- **Risk & Mitigation**: Potential delays, hardware constraints, simulation issues, and solutions.  
+
+Output: Markdown compatible with Docsurus, with headings (#, ##, ###) and bullets (-), frontmatter (title, description, order), ready to save as /docs/modules/development-plan.md."
